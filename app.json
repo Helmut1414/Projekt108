@@ -42,6 +42,11 @@
       ],
       "expo-font"
     ],
-    "owner": "helmut1414"
+    "owner": "helmut1414",
+    "extra": {
+      "eas": {
+        "projectId": "c8c86263-749b-46bf-8ab8-a7a123840dd6"
+      }
+    }
   }
 }
