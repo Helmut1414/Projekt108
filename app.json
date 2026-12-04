@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Projekt 108++",
+    "slug": "projekt-108",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.helmut1414.projekt108",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#13100e",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.helmut1414.projekt108"
+    },
+    "scheme": "projekt108",
+    "backgroundColor": "#13100e",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Projekt 108++ uses the camera to scan the barcode on a record sleeve and to photograph your own copy.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Projekt 108++ uses your photos so you can add a picture of your own copy of a record.",
+          "cameraPermission": "Projekt 108++ uses the camera to photograph your own copy of a record."
+        }
+      ],
+      "expo-font"
+    ],
+    "owner": "helmut1414"
+  }
+}
